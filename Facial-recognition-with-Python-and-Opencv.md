@@ -16,12 +16,36 @@ OpenCV ใช้ machine learning algorithms เพื่อ search หน้า
 
 เพื่อป้องกันปัณหานี้ OpenCV เลยใช้การทำงานที่เรียกว่า cascades ก็คือการแบ่งการตรวจสอบรูปให้เป็นหลายขั้นตอน ตามความละเอียดในการตรวจสอบ โดยขั้นแรกจะเริ่มจากตรวจคร่าวๆ ถ้าผ่านค่อยไปตรวจละเอียดมากขึ้น เรื่อยๆ จนครบ 
 
-ฟังดูอาจจะดูยากแต่จริงๆ แล้ว 
+ฟังดูอาจจะดูยากแต่จริงๆ แล้ว OpenCV มี ข้อมูลซึ่งเก็บอยู่ใน XML file มาให้เพื่อลดขั้นตอนตรงนี้นิดนึง ส่วนการจะสร้างไฟล์ข้อมูลนี้ขึ้นมาได้ยังไง ขอติดไว้ก่อนนะครับ 
 
 มาเริ่ม เขียน Code เลยดีครับ 
+ตัว code จริงๆ จะอยู่ใน file ชื่อว่า "Face_Detection.py" และ haarcascade_frontalface_default.xml ที่ทาง OpenCV ให้มาโดย clone ได้จาก [Repo](https://github.com/Nitisak/FaceDetection.git) นี้ได้เลยครับ 
+
+เริ่มจากการ Import libs มาใน Program เราก่อน โปรแกรมนี้เราต้องการ 2 Libs คือ cv2 คือ OpenCV และ sys จะรับ parameters จาก command line 
+
+`import cv2`
+
+`import sys`
+
+Program เราจะรับ Parameters เข้ามา 2 ตัวคือ รูปที่เรากำลังจะหา และ CaseCade data file.
+
 # Get user supplied values
-imagePath = sys.argv[1]
-cascPath = sys.argv[2]
+
+`imagePath = sys.argv[1]`
+
+`cascPath = sys.argv[2]`
+
+โหลด Cascade XML file เข้าสู่ Memory เพื่อจะทำไปใช้ต่อไป
+
+# Create the haar cascade
+`faceCascade = cv2.CascadeClassifier(cascPath)`
+
+อ่านรูปที่เราต้องการหา แล้วทำให้มันอยู่ในรูปแบบ grayscale.
+
+# Read the image
+`image = cv2.imread(imagePath)`
+`gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)`
+
 
 Credit :
 https://realpython.com/blog/python/face-recognition-with-python/ 
