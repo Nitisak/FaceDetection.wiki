@@ -21,31 +21,6 @@ OpenCV ใช้ machine learning algorithms เพื่อ search หน้า
 มาเริ่ม เขียน Code เลยดีครับ 
 ตัว code จริงๆ จะอยู่ใน file ชื่อว่า "Face_Detection.py" และ haarcascade_frontalface_default.xml ที่ทาง OpenCV ให้มาโดย clone ได้จาก [Repo](https://github.com/Nitisak/FaceDetection.git) นี้ได้เลยครับ 
 
-เริ่มจากการ Import libs มาใน Program เราก่อน โปรแกรมนี้เราต้องการ 2 Libs คือ cv2 คือ OpenCV และ sys จะรับ parameters จาก command line 
-
-`import cv2`
-
-`import sys`
-
-Program เราจะรับ Parameters เข้ามา 2 ตัวคือ รูปที่เรากำลังจะหา และ CaseCade data file.
-
-# Get user supplied values
-
-`imagePath = sys.argv[1]`
-
-`cascPath = sys.argv[2]`
-
-โหลด Cascade XML file เข้าสู่ Memory เพื่อจะทำไปใช้ต่อไป
-
-# Create the haar cascade
-`faceCascade = cv2.CascadeClassifier(cascPath)`
-
-อ่านรูปที่เราต้องการหา แล้วทำให้มันอยู่ในรูปแบบ grayscale.
-
-# Read the image
-`image = cv2.imread(imagePath)`
-`gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)`
-
 
 Credit :
 https://realpython.com/blog/python/face-recognition-with-python/ 
