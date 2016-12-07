@@ -2,11 +2,9 @@
 
 สวัสดีครับ พอดีช่วงนี้ผมลาหยุดยาวปีใหม่ ประกอบกับที่บ้านซึ่งเป็นร้านค้า ของหายบ่อยเลยว่าจะลองหาวิธีทำ facial recognition เพื่อจะเอาไปใช้ในการ ดูภาพกล้องวงจรปิด และพัฒนาเพิ่มเติมต่อไป
 
-พอดีไปเจอบทความเก่าซึ่งน่าสนใจเลยอยาก เอามาลองเขียนเผื่อ เพื่อนๆ พี่ๆ น้องๆ คนไหนมีอะไรแนะนำก็แตก Branch แล้ว commit มาได้เลยครับ ถ้าเห็นมีประโยชน์เดี่ยว merge ให้ 
-
 App นี้ผมจะลองใช้ Python 2.7 กับ OpenCV2.4.13 ซึ่งจะลงรายละเอียดถัดไป
 
-สิ่งที่เราจะต้องทำก่อนจะเขียนโปรแกรม ก็คือการติดตั้ง ลองดูวิธีจาก ลิงค์นี้นะครับ <Add Link >
+สิ่งที่เราจะต้องทำก่อนจะเขียนโปรแกรม ก็คือการติดตั้ง ลองดูวิธีจาก [Link](http://docs.opencv.org/2.4/doc/tutorials/introduction/windows_install/windows_install.html) นี้นะครับ 
 
 ## หลังจากนั้นเรา รู้จักกับ OpenCV กันก่อนดีกว่าครับ
 OpenCV (Open Source Computer Vision Library: http://opencv.org) คือ Open Source ที่ได้รับความนิยมอย่างมาก ที่ใช้ในการพัฒนาเป็น application เกี่ยวกับการประมวลผลรูปภาพจากคอมพิวเตอร์ สามารถใช้ได้กับ C++, C, Python and Java interfaces และ supports Windows, Linux, Mac OS, iOS รวมถึง Android.
@@ -23,6 +21,7 @@ OpenCV ใช้ machine learning algorithms เพื่อ search หน้า
 มาเริ่ม เขียน Code เลยดีครับ 
 ตัว code จริงๆ จะอยู่ใน file ชื่อว่า "Face_Detection.py" และ haarcascade_frontalface_default.xml ที่ทาง OpenCV ให้มาโดย clone ได้จาก [Repo](https://github.com/Nitisak/FaceDetection.git) นี้ได้เลยครับ 
 
+เพื่อนๆ พี่ๆ น้องๆ คนไหนมีอะไรแนะนำก็แตก Branch แล้ว commit มาได้เลยครับ ถ้าเห็นมีประโยชน์เดี่ยว merge ให้ 
 
 Credit :
 https://realpython.com/blog/python/face-recognition-with-python/ 
